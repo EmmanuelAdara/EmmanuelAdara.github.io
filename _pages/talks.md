@@ -4,7 +4,7 @@ title: "Talks and presentations"
 permalink: /talks/
 author_profile: true
 ---
-* **Joint Mathematics Meetings** Chicago, IL, January 12-15, 2027. 
+* **Joint Mathematics Meetings**, Chicago, IL, January 12-15, 2027. 
 NAM Haynes-Granville-Browne Session of Presentations by Recent Doctoral Recipients.
 Talk: "Solving Stochastic Biochemical Models: Classical, Numerical, and Machine Learning Approaches".
 
