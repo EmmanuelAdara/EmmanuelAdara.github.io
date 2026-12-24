@@ -5,7 +5,7 @@ permalink: /talks/
 author_profile: true
 ---
 * **Joint Mathematics Meetings** Chicago, IL, January 12-15, 2027
-NAM Haynes-Granville-Browne Session of Presentations by Recent Doctoral Recipients
+NAM Haynes-Granville-Browne Session of Presentations by Recent Doctoral Recipients.
 Talk: "Solving Stochastic Biochemical Models: Classical, Numerical, and Machine Learning Approaches".
 
 * <a href="https://www.math.union.edu/~carneys/UnionMathConference2026/UCMC2026index.html"> **Union College Mathematics Conference**,
